@@ -33,3 +33,7 @@ p {
 .map-row.flip {
   flex-direction: row-reverse;  
 }
+
+.map-row.full .map-embed {
+  flex: 1 1 100%;  /* chart fills the whole width; its text goes below */
+}
