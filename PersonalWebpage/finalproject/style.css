@@ -15,21 +15,21 @@ p {
 
 
 .map-row {
-  display: flex;        /* puts the map and text side by side */
-  flex-wrap: wrap;      /* stacks them on small screens */
+  display: flex;        
+  flex-wrap: wrap;      
   align-items: flex-start;
-  gap: 30px;            /* space between map and text */
+  gap: 30px;            
   margin: 20px 0;
 }
 
 .map-embed {
-  flex: 0 1 500px;      /* map width: change 500px to resize */
+  flex: 0 1 600px;      
 }
 
 .map-text {
-  flex: 1 1 250px;      /* text takes the remaining space */
+  flex: 1 1 250px;      
 }
 
 .map-row.flip {
-  flex-direction: row-reverse;  /* chart on the right, text on the left */
+  flex-direction: row-reverse;  
 }
