@@ -6,3 +6,19 @@ header ul {
 
 
 
+
+.map-row {
+  display: flex;        /* puts the map and text side by side */
+  flex-wrap: wrap;      /* stacks them on small screens */
+  align-items: flex-start;
+  gap: 30px;            /* space between map and text */
+  margin: 20px 0;
+}
+
+.map-embed {
+  flex: 0 1 500px;      /* map width: change 500px to resize */
+}
+
+.map-text {
+  flex: 1 1 250px;      /* text takes the remaining space */
+}
