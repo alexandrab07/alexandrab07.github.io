@@ -22,3 +22,7 @@ header ul {
 .map-text {
   flex: 1 1 250px;      /* text takes the remaining space */
 }
+
+.map-row.flip {
+  flex-direction: row-reverse;  /* chart on the right, text on the left */
+}
