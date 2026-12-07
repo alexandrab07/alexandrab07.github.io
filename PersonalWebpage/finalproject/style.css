@@ -1,7 +1,18 @@
+.container {
+  max-width: 1300px;   /* caps how wide the content can get */
+  margin: 0 auto;      /* centers it on the screen */
+  padding: 0 25px;   /* space between content and screen edge */
+}
+
 header ul {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+h1{
+  text-align: center;
+  margin-top : 32px 
 }
 
 p {
